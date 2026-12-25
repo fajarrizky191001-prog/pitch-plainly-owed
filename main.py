@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Write the Plainly Owed pitch exchange entry."""
+"""Write the Plainly Owed pitch exchange entry.
+
+The Investor's hard question was what happens when a client ignores
+the letter; the answer put the day-14 stop rule in writing, and the
+pitch closed at 84 of 100.
+"""
 
 from pathlib import Path
 
